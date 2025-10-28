@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Gajjar - AI/ML Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* "Monochrome Midnight" Theme */
+        :root {
+            --bg-color: #0d1117; /* Very dark gray, almost black */
+            --card-color: #161b22; /* Darker gray for cards */
+            --text-primary: #e6edf3; /* Off-white for headings */
+            --text-secondary: #b0bac6; /* Lighter gray for body text */
+            --accent-color: #38bdf8; /* Electric blue */
+        }
+        body {
+            background-color: var(--bg-color);
+        }
+        /* Custom scroll animations */
+        .scroll-animate {
+            opacity: 0;
+            transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .scroll-animate.fade-up {
+            transform: translateY(50px);
+        }
+        .scroll-animate.zoom-in {
+            transform: scale(0.95);
+        }
+        .scroll-animate.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        /* Custom card style */
+        .content-card {
+            background-color: var(--card-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            border: 1px solid #30363d;
+        }
+        .content-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-color);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-color);
+            border-radius: 4px;
+        }
+        /* Ensure smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-slate-900">
+    <div id="root"></div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.dots.min.js"></script>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.2.0",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+        "react/": "https://aistudiocdn.com/react@^19.2.0/"
+      }
+    }
+    </script>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
