@@ -17,8 +17,8 @@ export const websites = {
 };
 
 export const socials = {
-  linkedin: "https://www.linkedin.com/in/thejaygajjar/",
-  github: "https://github.com/thejaygajjar"
+  linkedin: "https://www.linkedin.com/in/jay-g-0665731ba/",
+  github: "https://github.com/jaygajjar9"
 };
 
 export const experiences: ExperienceItem[] = [
@@ -103,12 +103,12 @@ export const experiences: ExperienceItem[] = [
 export const projects: Project[] = [
   {
     name: "IntelligentLLM",
-    url: "https://www.intelligentllm.com",
+    url: "www.intelligentllm.com",
     description: "A scalable web app optimized for AI workloads, featuring a no-code/low-code interface for building intelligent agents and streamlining workflow automation."
   },
   {
     name: "JG Developer",
-    url: "https://www.jgdeveloper.com",
+    url: "www.jgdeveloper.com",
     description: "A software development and cloud services company specializing in SaaS solutions, with expertise in SAP integrations and AWS cloud infrastructure."
   }
 ];
